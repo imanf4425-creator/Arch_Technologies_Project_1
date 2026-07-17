@@ -1,0 +1,100 @@
+/* ── Section header ── */
+.sec-label {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.5rem;
+}
+
+.sec-title {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin-bottom: 0.5rem;
+}
+
+.sec-sub {
+  color: var(--text-2);
+  font-size: 0.95rem;
+  margin-bottom: 2.5rem;
+  max-width: 520px;
+}
+
+/* ── Glass card ── */
+.card {
+  background: var(--grad-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  backdrop-filter: blur(8px);
+  transition: border-color var(--ease), box-shadow var(--ease), transform var(--ease);
+}
+.card:hover {
+  border-color: var(--border-hover);
+  box-shadow: var(--glow-violet);
+  transform: translateY(-2px);
+}
+
+/* ── Badge ── */
+.badge {
+  display: inline-block;
+  padding: 0.2em 0.65em;
+  background: rgba(99,102,241,0.12);
+  border: 1px solid rgba(99,102,241,0.2);
+  color: var(--violet-light);
+  border-radius: 99px;
+  font-size: 0.73rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background var(--ease);
+}
+.badge:hover { background: rgba(99,102,241,0.22); }
+
+/* ── Buttons ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.6rem 1.4rem;
+  border-radius: 99px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all var(--ease);
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--grad-brand);
+  color: #fff;
+  box-shadow: 0 4px 20px rgba(99,102,241,0.35);
+}
+.btn-primary:hover { box-shadow: 0 6px 28px rgba(99,102,241,0.55); transform: translateY(-1px); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--violet-light);
+  border: 1px solid rgba(99,102,241,0.4);
+}
+.btn-outline:hover { background: rgba(99,102,241,0.1); border-color: var(--violet); }
+
+/* ── Form ── */
+.field-error { display: block; font-size: 0.8rem; color: #f87171; margin-top: 0.25rem; }
+.confirmation-message { padding: 0.75rem 1rem; border-radius: var(--radius); background: rgba(52,211,153,0.1); color: var(--green); border: 1px solid rgba(52,211,153,0.25); font-weight: 500; font-size: 0.875rem; }
+.placeholder-message { color: var(--text-3); font-style: italic; font-size: 0.9rem; }
+.link-unavailable { text-decoration: line-through; color: var(--text-3); }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: rgba(99,102,241,0.3); border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(99,102,241,0.5); }

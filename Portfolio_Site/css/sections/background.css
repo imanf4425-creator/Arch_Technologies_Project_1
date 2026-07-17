@@ -1,0 +1,48 @@
+.subsection-heading {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 2rem 0 0.9rem;
+  display: block;
+}
+
+.entry-list { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.entry {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  backdrop-filter: blur(8px);
+  transition: border-color var(--ease), box-shadow var(--ease), transform var(--ease);
+}
+.entry:hover {
+  border-color: var(--border-hover);
+  box-shadow: 0 0 24px rgba(99,102,241,0.15);
+  transform: translateX(4px);
+}
+
+.entry-year {
+  background: linear-gradient(135deg, rgba(99,102,241,0.2), rgba(34,211,238,0.1));
+  color: var(--violet-light);
+  border: 1px solid rgba(99,102,241,0.25);
+  border-radius: var(--radius-sm);
+  padding: 0.2rem 0.55rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.entry-details { display: flex; flex-direction: column; gap: 0.2rem; }
+.entry-institution, .entry-cert-name { font-weight: 700; color: var(--text); font-size: 0.925rem; }
+.entry-degree, .entry-issuer { color: var(--text-2); font-size: 0.82rem; }

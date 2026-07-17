@@ -1,0 +1,4 @@
+.testimonials-empty, .testimonials-grid { color: var(--text-2); font-size: 0.875rem; }
+.testimonial-text { font-style: italic; color: var(--text-2); margin-bottom: 0.75rem; }
+.testimonial-name { font-weight: 600; color: var(--text); }
+.testimonial-relationship { color: var(--text-3); font-size: 0.8rem; }

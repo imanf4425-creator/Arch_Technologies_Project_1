@@ -1,0 +1,16 @@
+{
+  "name": "arch-tech-web-dev",
+  "version": "1.0.0",
+  "description": "Arch Technologies Web Dev Internship — Portfolio Site and To-Do App",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "fast-check": "3.22.0",
+    "vitest": "2.1.8",
+    "jsdom": "25.0.1",
+    "@vitest/coverage-v8": "2.1.8"
+  }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Board</title>
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="3"/>
+        <path d="M9 12l2 2 4-4"/>
+      </svg>
+      Task Board
+    </div>
+    <span class="header-meta" id="header-date"></span>
+  </header>
+
+  <main>
+
+    <div id="warning-banner" role="status" aria-live="polite" hidden></div>
+    <div id="error-banner"   role="alert"  aria-live="assertive" hidden></div>
+
+    <!-- Stats bar -->
+    <div class="stats-bar">
+      <div class="stat-pill">
+        📋 Total &nbsp;<b id="stat-total">0</b>
+      </div>
+      <div class="stat-pill done">
+        ✅ Done &nbsp;<b id="stat-done">0</b>
+      </div>
+      <div class="progress-row">
+        <div class="progress-track">
+          <div id="progress-bar" style="width:0%"></div>
+        </div>
+        <span id="progress-pct">0%</span>
+      </div>
+    </div>
+
+    <!-- Add task -->
+    <div class="add-panel">
+      <p class="add-panel-title">➕ Add New Task</p>
+      <div class="add-row">
+        <input
+          type="text"
+          id="task-input"
+          aria-label="New task title"
+          aria-describedby="task-input-error"
+          maxlength="200"
+          placeholder="What needs to be done?"
+          autocomplete="off"
+        />
+        <button type="button" class="btn-add" aria-label="Add task">
+          + Add Task
+        </button>
+      </div>
+      <span id="task-input-error" role="alert" class="field-error"></span>
+    </div>
+
+    <!-- Kanban board -->
+    <div id="board" aria-label="Task board"></div>
+
+  </main>
+
+  <footer>
+    <p>Task Board &copy; 2026 — Add tasks, track progress, stay productive.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script>
+    // Set today's date in header
+    const d = new Date();
+    document.getElementById('header-date').textContent =
+      d.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+  </script>
+
+</body>
+</html>
